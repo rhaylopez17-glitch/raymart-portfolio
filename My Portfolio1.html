@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raymart S. Lopez | Portfolio</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #0f172a;
+            color: #e2e8f0;
+            scroll-behavior: smooth;
+        }
+
+        header {
+            background: #020617;
+            padding: 20px;
+            text-align: center;
+            animation: fadeDown 1s ease;
+        }
+
+        header h1 {
+            margin: 0;
+            color: #38bdf8;
+        }
+
+        nav a {
+            color: #e2e8f0;
+            margin: 0 10px;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        section {
+            padding: 60px 20px;
+            max-width: 900px;
+            margin: auto;
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease;
+        }
+
+        section.show {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        h2 {
+            color: #38bdf8;
+            border-bottom: 2px solid #38bdf8;
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+
+        .card {
+            background: #1e293b;
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: 10px;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px) scale(1.02);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #020617;
+        }
+
+        .contact a {
+            color: #38bdf8;
+            text-decoration: none;
+        }
+
+        /* Animations */
+        @keyframes fadeDown {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Raymart S. Lopez</h1>
+    <p>Data Analyst | Inventory Management | Supply Analyst</p>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        I am a detail-oriented Data Analyst with experience in inventory management and supply analysis.
+        I focus on organizing data, identifying trends, and helping businesses make better decisions.
+    </p>
+</section>
+
+<section id="skills">
+    <h2>Skills</h2>
+    <div class="card">Data Analysis</div>
+    <div class="card">Inventory Management</div>
+    <div class="card">Supply Chain Analysis</div>
+    <div class="card">Computer Hardware Servicing (NC II)</div>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+    
+    <div class="card">
+        <h3>Inventory Tracking System</h3>
+        <p>Developed a system to track stock levels and improve inventory accuracy.</p>
+    </div>
+
+    <div class="card">
+        <h3>Supply Data Analysis</h3>
+        <p>Analyzed supply chain data to optimize stock levels and reduce shortages.</p>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <p class="contact">
+        Email: <a href="mailto:rhaylopez17@gmail.com">rhaylopez17@gmail.com</a><br>
+        Phone: +63 938 869 0917
+    </p>
+</section>
+
+<footer>
+    <p>© 2026 Raymart S. Lopez</p>
+</footer>
+
+<script>
+    // Scroll animation
+    const sections = document.querySelectorAll("section");
+
+    window.addEventListener("scroll", () => {
+        sections.forEach(section => {
+            const sectionTop = section.getBoundingClientRect().top;
+            if(sectionTop < window.innerHeight - 100) {
+                section.classList.add("show");
+            }
+        });
+    });
+</script>
+
+</body>
+</html>
